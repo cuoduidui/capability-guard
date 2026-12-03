@@ -1,0 +1,46 @@
+{
+  "name": "dsh-skill-capability-guard",
+  "version": "1.0.0",
+  "private": false,
+  "license": "MIT",
+  "author": "cuoduidui",
+  "type": "module",
+  "description": "Registers the capability-guard skill: audit skills across Codex, Claude Code, Cursor and DSH, score overlapping capabilities, and physically move a skill out of every scan root so new sessions never see it.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cuoduidui/capability-guard.git"
+  },
+  "homepage": "https://github.com/cuoduidui/capability-guard#readme",
+  "bugs": {
+    "url": "https://github.com/cuoduidui/capability-guard/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "skill",
+    "capability",
+    "mcp",
+    "overlap"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "scripts",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
